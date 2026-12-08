@@ -1,0 +1,14 @@
+.app{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+nav{display:flex;flex-direction:column;gap:6px;padding:24px 16px;background:#221830}nav b{font:500 24px Fraunces,serif;margin-bottom:20px}
+nav button{background:none;border:0;color:#cfc3d8;text-align:left;padding:11px 14px;border-radius:10px;font:600 15px Manrope;cursor:pointer}nav button[aria-current]{background:#f5b45f;color:#2b1d4a}
+.content{padding:32px;display:grid;gap:18px;align-content:start;min-width:0}h2{font:500 34px Fraunces,serif}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-block:1px solid #ffffff22}.stats div{padding:18px 0;display:grid}.stats strong{font:500 36px Fraunces,serif;color:#f5b45f}
+article{background:#ffffff0a;border-radius:16px;padding:20px;display:grid;gap:12px}article header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;font-size:12px;color:#8d809a}li{border-top:3px solid #ffffff22;padding-top:6px;overflow:hidden}li.on{border-color:#f5b45f;color:#fff}
+.bar{height:8px;background:#ffffff1a;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#f5b45f;transition:width .2s}
+a{color:#8dffb0}
+.covers{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.covers button{height:170px;border:2px solid transparent;border-radius:14px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;padding:14px;cursor:pointer;font-family:Manrope}.covers button[aria-pressed=true]{border-color:#fff}
+.c0{background:linear-gradient(160deg,#b4476b,#2b1d4a)}.c1{background:linear-gradient(160deg,#c9823a,#4a1d2b)}.c2{background:linear-gradient(160deg,#3a8f8a,#1d2b4a)}.c3{background:linear-gradient(160deg,#6d5bb5,#1c1230)}
+.row{border-top:1px solid #ffffff1a;padding-top:10px}.row button{background:none;border:1px solid #f5b45f;color:#f5b45f;border-radius:20px;padding:6px 14px;cursor:pointer}
+select{padding:12px;border-radius:10px;background:#2b2038;color:#fff;border:0}.drop{border:2px dashed #f5b45f;border-radius:14px;padding:36px;justify-items:center;cursor:pointer}.drop input{max-width:100%}
+@media(max-width:700px){.app{grid-template-columns:1fr;align-content:start}nav{flex-direction:row;overflow-x:auto;padding:10px}nav b{display:none}.content{padding:18px}ol{font-size:10px}}

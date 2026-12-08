@@ -1,0 +1,15 @@
+.app{font-family:Inter,sans-serif;color:#fff;background:linear-gradient(35deg,#c99bb0 0%,#8689ae 38%,#8f93b8 65%,#bfa5bd 100%) fixed;grid-template-columns:220px minmax(0,1fr)}
+.app h2,.app h3,.app nav b,.app strong{font-family:Inter,sans-serif;font-weight:300;color:#fff}.app h2{font-size:28px}.app h3{font-size:18px;font-weight:500}
+.app nav{background:#ffffff14;border-right:1px solid #ffffff33}.app nav button{color:#fff;border-radius:99px}.app nav button[aria-current]{background:#fff;color:#33314d;box-shadow:none}
+.app article{background:#ffffff1f;border:1px solid #ffffff38;border-radius:22px;backdrop-filter:blur(18px);min-width:0}
+.app .row{border-color:#ffffff2e}.app .row button,.app .top button,.app .plan{background:#ffffff1f;border:1px solid #ffffff40;color:#fff;border-radius:99px;padding:8px 16px}.app .plan{border-radius:18px}
+.app button[aria-pressed=true]{background:#fff;color:#33314d}.app a{color:#fff}.app label,.app ol,.app li.on{color:#fff}.app .bar{background:#ffffff33}.app .bar i{background:#ffd3c4}
+.app input:not([type=range]):not([type=file]),.app select{background:#fff;color:#33314d;border:0}.app .covers button[aria-pressed=true]{background:none;border-color:#fff}.app .covers button{border-radius:18px}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid #ffffff33;padding-bottom:16px}.top div{display:flex;gap:8px;flex-wrap:wrap}
+.home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.list{grid-column:1/-1}
+.ring{--r:128px;position:relative;min-height:350px;display:grid;place-items:center;overflow:hidden}.wreath{position:absolute;inset:0}.wreath i{position:absolute;left:calc(50% - 14px);top:calc(50% - 14px);width:28px;height:28px;display:grid;place-items:center;font-style:normal}
+.core{position:relative;width:200px;height:200px;border-radius:50%;background:#ffffff2b;backdrop-filter:blur(10px);display:grid;place-content:center;text-align:center}.core strong{font-size:58px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.cards strong{font-size:36px}.cards svg{width:100%}.cards path{fill:none;stroke:#fff;stroke-width:2}
+.dark{background:#15131f;color:#fff;border:0;border-radius:99px;padding:13px}
+@media(max-width:1100px){.home{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.app{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:1fr}}

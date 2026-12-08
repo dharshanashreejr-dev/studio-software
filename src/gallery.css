@@ -1,0 +1,8 @@
+.gal{max-width:1100px;margin:auto;padding:20px;display:grid;gap:16px}.gal header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.gal button{background:none;border:1px solid #f5b45f;color:#f5b45f;border-radius:20px;padding:7px 12px;cursor:pointer}.gal button[aria-pressed=true]{background:#f5b45f;color:#2b1d4a}.gal button:disabled{opacity:.45;cursor:default}
+.count{position:sticky;top:0;z-index:2;background:#221830;border-radius:12px;padding:14px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.meters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.meters label{font-size:13px}progress{width:100%;accent-color:#f5b45f}
+.rituals{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#ffb0a0}.rituals .ok{color:#8dffb0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+figure{border:3px solid transparent;border-radius:14px;padding:6px;display:grid;gap:8px}figure.Select{border-color:#8dffb0}figure.Maybe{border-color:#f5b45f}figure.Reject{opacity:.45}
+figure>div:first-child{aspect-ratio:4/3;border-radius:10px;display:flex;align-items:flex-end;padding:10px}figcaption{font-size:12px;color:#bfb2c9}.acts{display:flex;gap:4px;justify-content:space-between}

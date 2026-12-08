@@ -1,0 +1,30 @@
+.app{background:radial-gradient(circle at 75% 0,#3a1a3f,#0d0812 55%,#050308);color:#f5efe2}
+.app h1,.app h2,.app h3,.app strong,.app nav b{color:#f5efe2}.app h2{font:400 40px Antonio,sans-serif}.app nav{border-color:#f5efe21f}
+.app nav button{color:#bfb2c4}.app nav button[aria-current]{background:#f5efe2;color:#151510}
+.app article,.app aside,.app .newev,.app .actions button,.app .stats div{background:#ffffff0d;border:1px solid #f5efe21f;border-radius:18px;color:#f5efe2;box-shadow:none}
+.app .row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:center;gap:16px;min-height:60px;padding:8px 0;border-color:#f5efe21a;overflow-wrap:anywhere}.app .row>:last-child:not(:first-child){justify-self:end}
+.app .row button,.app .chips button{background:#ffffff0f;border:1px solid #f5efe233;color:#f5efe2;border-radius:99px;padding:10px 18px}
+.app .chips button[aria-pressed=true],.app .dark,.app .chips button.dark{background:#f5efe2;color:#151510}
+.app input:not([type=range]):not([type=file]),.app select{background:#00000059;color:#f5efe2;border:1px solid #f5efe233;width:100%;height:46px}.app option{color:#000}
+.app .welcome p,.app .actions span,.app .stats span,.app .feed span,.app label,.app li{color:#bfb2c4}.app li.on{color:#fff;border-color:#ff7fb0}.app li{border-color:#ffffff22}
+.app .feed button{color:#f5efe2;border-color:#f5efe21a}.app .bar{background:#ffffff1f}.app .bar i{background:linear-gradient(90deg,#9c7be0,#ff7fb0)}.app a{color:#ffc2de}
+.app .covers{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.app .covers button{height:220px;border:2px solid #f5efe21f;border-radius:18px;background:linear-gradient(160deg,#6e4fc8,#2a1030)}
+.app .covers button[aria-pressed=true]{border-color:#ff7fb0;background:#2a1030}.covers img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.covers button::after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#000d)}.covers b,.covers span{z-index:1}
+.app .plan{background:#ffffff0d;color:#f5efe2;border-color:#f5efe233}.app .plan[aria-pressed=true]{border-color:#ff7fb0}
+.newev{display:grid;gap:18px;padding:22px}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.chips,.thumbs{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:10px}.app .err{color:#ffb4b4}
+/* light theme: mostly white with light purple */
+.app{background:#fff;color:#241b3a}
+.app h1,.app h2,.app h3,.app strong,.app nav b{color:#241b3a}
+.app nav{background:#f6f2ff;border-color:#e9e1fb}.app nav button{color:#6b6285}.app nav button[aria-current]{background:#e6dcff;color:#3d2a78}
+.app article,.app .newev,.app .actions button,.app .stats div{background:#fff;border:1px solid #e9e1fb;color:#241b3a;box-shadow:0 4px 18px #6e4fc80f}
+.app aside{background:#f9f7ff;border:1px solid #e9e1fb;color:#241b3a}
+.app .row{border-color:#eee9fa}.app .row button,.app .chips button,.app .plan{background:#fff;border:1px solid #d9cdf7;color:#3d2a78}
+.app .chips button[aria-pressed=true],.app .dark,.app .chips button.dark{background:#7c5cd6;border-color:#7c5cd6;color:#fff}
+.app input:not([type=range]):not([type=file]),.app select{background:#fff;color:#241b3a;border-color:#d9cdf7}
+.app .welcome p,.app .actions span,.app .stats span,.app .feed span,.app label,.app li{color:#6b6285}.app li{border-color:#eee9fa}.app li.on{color:#3d2a78;border-color:#7c5cd6}
+.app .feed button{color:#241b3a;border-color:#eee9fa}.app .bar{background:#eee9fa}.app .bar i{background:#9c7be0}.app a{color:#6e4fc8}
+.app .covers button{border-color:#e9e1fb;color:#fff}.app .covers button[aria-pressed=true]{border-color:#7c5cd6;border-width:3px}
+.app .plan[aria-pressed=true]{background:#f0eaff;border-color:#7c5cd6}.app .err{color:#b42318}.app .me{background:#e6dcff;color:#3d2a78}.app .me button{background:#fff;color:#3d2a78}
+.app .spark{color:#b79cf0}.app input[type=range]{accent-color:#7c5cd6}
+.gal .grid img,.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}.app .shot{display:grid;gap:8px;min-width:0;overflow-wrap:anywhere}.shot audio{width:100%}
